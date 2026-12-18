@@ -12,6 +12,8 @@
 
 - [ChatGPT Plus 充值：自己付、代充、成品号怎么选](docs/chatgpt-plus-topup.md)
 - [Claude Pro 充值：Pro、Max、Ultra 选哪档，怎么开到自己账号](docs/claude-pro-topup.md)
+- [Gemini 充值：Google AI Plus、Pro、Ultra 选哪档，怎么开到自己账号](docs/gemini-topup.md)
+- [Codex 充值：给登录 Codex 的 ChatGPT 账号开 Plus 还是 Pro](docs/codex-topup.md)
 
 ## 先分清两种东西
 
