@@ -8,6 +8,11 @@
 >
 > **先说风险**：OpenAI [使用条款](https://openai.com/policies/terms-of-use/)不允许共享账号凭据，也不允许让别人使用你的账号。账号会不会受限制，由官方决定，任何第三方都保证不了。能用官方支持的方式直接付款，就直接付款。
 
+## 分专题文档
+
+- [ChatGPT Plus 充值：自己付、代充、成品号怎么选](docs/chatgpt-plus-topup.md)
+- [Claude Pro 充值：Pro、Max、Ultra 选哪档，怎么开到自己账号](docs/claude-pro-topup.md)
+
 ## 先分清两种东西
 
 | | 代充 | 成品号 |
